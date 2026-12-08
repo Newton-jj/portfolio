@@ -5,7 +5,7 @@ export const portfolio = {
   intro: 'I build practical web applications, work with databases and operating systems, and explore cybersecurity through hands-on learning and technical projects.',
   about: 'I’m a Computer Science and Mathematics student at Multimedia University in Kenya. I enjoy building practical software, learning through projects and technical labs, and understanding the systems behind the applications we use. My interests span full-stack development, databases, networking, operating systems, and cybersecurity—with a focus on technology that is useful, reliable, and secure.',
   status: { enabled: true, text: 'Open to work' }, location: 'Nairobi, Kenya', email: 'newtonmwenda05@example.com',
-  socials: { github: 'https://github.com/Newton-jj', linkedin: 'https://www.linkedin.com/in/newton-mwenda-289101357?utm_source=share_via&utm_content=profile&utm_medium=member_android' }, cvPath: '/documents/Newton-Mwenda-CV.pdf',
+  socials: { github: 'https://github.com/Newton-jj', linkedin: 'https://www.linkedin.com/in/newton-mwenda-289101357?utm_source=share_via&utm_content=profile&utm_medium=member_android' }, cvPath: `${import.meta.env.BASE_URL}documents/Newton-Mwenda-CV.pdf`,
   education: { institution: 'Multimedia University', program: 'Computer Science and Mathematics', expectedGraduation: 'May 2027 (expected; please confirm)', areas: ['Software engineering', 'Databases', 'Networking', 'Operating systems', 'Mathematics'] },
   skills: [
     { name: 'Frontend', icon: 'bi-window', description: 'Building accessible, responsive web interfaces.', items: [['HTML5','Working knowledge'],['CSS3','Working knowledge'],['JavaScript','Working knowledge'],['React','Developing'],['Bootstrap 5','Working knowledge']] },

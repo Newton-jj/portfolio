@@ -28,4 +28,4 @@ The certificate manager accepts PDF, PNG, JPG, and JPEG files up to 5 MB with a 
 
 ## Publish with GitHub Pages
 
-Push the repository to GitHub. Open **Settings → Pages** and choose **GitHub Actions**, then use a Pages workflow that runs `npm ci`, `npm run build`, and publishes the `dist` directory. Vite must build the site before GitHub Pages serves it. No backend or API keys are required.
+The `.github/workflows/pages.yml` workflow builds the site and publishes the `dist` directory on every push to `master`. In the repository, open **Settings → Pages** and choose **GitHub Actions** as the source if it is not already selected. The repository project site will be served under `/portfolio/`. No backend or API keys are required.
